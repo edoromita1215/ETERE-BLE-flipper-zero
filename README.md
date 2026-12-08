@@ -1,2 +1,9 @@
 # ETERE-BLE-flipper-zero
-Hello guys, I'm new in GitHub and I wanted to share with y'all my new flipper zero projects that I made co-working with Claude. This one is a flipper zero BLE scanner.
+INSTALLING IT
+flash the zip momentum firmware, custom firmware, stable, no bugs found.
+the firmware enables the access to able scanning.
+then flash second file.
+you will find the app ETERE BLE in the homescreen, 
+to make the app work go disable the bluetooth in settings.
+add comments if any issues occur.
+thanks!
